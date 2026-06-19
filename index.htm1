@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>مقلب</title>
+<style>
+body{
+    background:#000;
+    color:red;
+    font-family:Arial;
+    text-align:center;
+    margin-top:100px;
+}
+h1{
+    font-size:50px;
+    animation:blink 0.5s infinite;
+}
+@keyframes blink{
+    50%{opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<h1>⚠️ تم تهكير جهازك ⚠️</h1>
+<h2>من قبل sab___123</h2>
+
+<script>
+setInterval(() => {
+    alert("خطر! تم اختراق النظام!");
+}, 3000);
+</script>
+
+</body>
+</html>
